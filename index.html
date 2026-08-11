@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Gym | Gimnasio en Tucumán y Catamarca</title>
+<meta name="description" content="Gimnasio con sedes en Tucumán y Catamarca. Musculación, funcional, spinning y boxeo. Máquinas nuevas y aire acondicionado.">
+<link rel="canonical" href="https://blackgym.com.ar/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://blackgym.com.ar/">
+<meta property="og:site_name" content="Black Gym">
+<meta property="og:title" content="Black Gym | Gimnasio en Tucumán y Catamarca">
+<meta property="og:description" content="Musculación, funcional, spinning y boxeo. Máquinas nuevas, aire acondicionado. Sedes en Tucumán y Catamarca.">
+<meta property="og:image" content="https://blackgym.com.ar/img/logo.webp">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Logo de Black Gym">
+<meta property="og:locale" content="es_AR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Black Gym | Gimnasio en Tucumán y Catamarca">
+<meta name="twitter:description" content="Musculación, funcional, spinning y boxeo. Máquinas nuevas, aire acondicionado. Sedes en Tucumán y Catamarca.">
+<meta name="twitter:image" content="https://blackgym.com.ar/img/logo.webp">
+
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<link rel="apple-touch-icon" href="img/logo.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          heading: ['Oswald', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ExerciseGym",
+      "@id": "https://blackgym.com.ar/#tucuman",
+      "name": "Black Gym Tucumán",
+      "image": "https://blackgym.com.ar/img/logo.webp",
+      "url": "https://www.instagram.com/blackgym.tuc/",
+      "sameAs": ["https://www.instagram.com/blackgym.tuc/"],
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Independencia esq. Baltazar Aguirres",
+        "addressLocality": "San Miguel de Tucumán",
+        "addressRegion": "Tucumán",
+        "addressCountry": "AR"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "opens": "07:00",
+          "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday"],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ]
+    },
+    {
+      "@type": "ExerciseGym",
+      "@id": "https://blackgym.com.ar/#catamarca",
+      "name": "Black Gym Catamarca",
+      "image": "https://blackgym.com.ar/img/logo.webp",
+      "url": "https://www.instagram.com/blackgym.cta/",
+      "sameAs": ["https://www.instagram.com/blackgym.cta/"],
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Misiones y Juan B. Justo",
+        "addressLocality": "San Fernando del Valle de Catamarca",
+        "addressRegion": "Catamarca",
+        "addressCountry": "AR"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "opens": "07:00",
+          "closes": "23:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday"],
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; }
+  h1, h2, h3, h4, .font-heading { font-family: 'Oswald', sans-serif; }
+
+  .stripes {
+    background-image: repeating-linear-gradient(45deg, #fff 0 10px, #000 10px 20px);
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity .6s ease-out, transform .6s ease-out;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+    * {
+      animation-duration: 0.001ms !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+</style>
+</head>
+<body class="bg-black text-white antialiased">
+
+<!-- ===== HEADER ===== -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-black/95 border-b border-white/10 backdrop-blur-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 lg:h-20">
+    <a href="#inicio" class="flex items-center gap-2 shrink-0">
+      <img src="img/logo.webp" alt="Black Gym" width="1080" height="1080" class="h-11 w-11 lg:h-14 lg:w-14 object-cover rounded-sm border border-white/20">
+      <span class="font-heading text-xl lg:text-2xl font-semibold tracking-wide uppercase">Black Gym</span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-8 font-heading uppercase text-sm tracking-wider">
+      <a href="#inicio" class="hover:text-white/60 transition-colors">Inicio</a>
+      <a href="#clases" class="hover:text-white/60 transition-colors">Clases</a>
+      <a href="#sedes" class="hover:text-white/60 transition-colors">Sedes</a>
+      <a href="#planes" class="hover:text-white/60 transition-colors">Planes</a>
+      <a href="#galeria" class="hover:text-white/60 transition-colors">Galería</a>
+      <a href="#nosotros" class="hover:text-white/60 transition-colors">Nosotros</a>
+      <a href="#contacto" class="hover:text-white/60 transition-colors">Contacto</a>
+    </nav>
+
+    <a href="#contacto" class="hidden lg:inline-block bg-white text-black font-heading uppercase text-sm tracking-wider font-semibold px-6 py-3 hover:bg-white/80 transition-colors">
+      Sumate ahora
+    </a>
+
+    <button id="menu-btn" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú de navegación" class="lg:hidden p-2 border border-white/30">
+      <svg id="icon-open" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+      <svg id="icon-close" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+
+  <nav id="mobile-menu" class="hidden lg:hidden bg-black border-t border-white/10 px-4 py-4 flex flex-col gap-1 font-heading uppercase text-sm tracking-wider">
+    <a href="#inicio" class="py-3 border-b border-white/10">Inicio</a>
+    <a href="#clases" class="py-3 border-b border-white/10">Clases</a>
+    <a href="#sedes" class="py-3 border-b border-white/10">Sedes</a>
+    <a href="#planes" class="py-3 border-b border-white/10">Planes</a>
+    <a href="#galeria" class="py-3 border-b border-white/10">Galería</a>
+    <a href="#nosotros" class="py-3 border-b border-white/10">Nosotros</a>
+    <a href="#contacto" class="py-3 mb-2">Contacto</a>
+    <a href="#contacto" class="bg-white text-black text-center font-semibold px-6 py-3">Sumate ahora</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<section id="inicio" class="relative min-h-[100svh] flex items-end lg:items-center pt-16 lg:pt-20">
+  <div class="absolute inset-0">
+    <img src="img/sede-tucuman-2.webp" alt="Zona funcional de Black Gym con bicicletas de spinning, kettlebells de colores y saco de boxeo sobre piso de césped sintético" width="1440" height="1920" class="w-full h-full object-cover object-center">
+    <div class="absolute inset-0 bg-black/75"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/30"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 pt-24 lg:py-24 w-full">
+    <p class="reveal font-heading uppercase tracking-[0.3em] text-xs sm:text-sm text-white/70 mb-4">Tucumán &amp; Catamarca</p>
+    <h1 class="reveal font-heading uppercase font-semibold text-5xl sm:text-6xl lg:text-7xl xl:text-8xl leading-[0.95] mb-6">
+      <span class="sr-only">Black Gym — Gimnasio en Tucumán y Catamarca. </span>
+      <span aria-hidden="true">Fuerza.<br>Disciplina.<br>Resultados.</span>
+    </h1>
+    <p class="reveal inline-block border border-white/40 px-4 py-2 font-heading uppercase tracking-widest text-xs sm:text-sm mb-8">
+      Máquinas nuevas · Aire acondicionado
+    </p>
+    <div class="reveal flex flex-col sm:flex-row gap-4">
+      <a href="#sedes" class="bg-white text-black text-center font-heading uppercase font-semibold tracking-wider px-8 py-4 hover:scale-105 transition-transform">
+        Conocé nuestras sedes
+      </a>
+      <a href="https://wa.me/549XXXXXXXXXX" target="_blank" rel="noopener" class="border-2 border-white text-white text-center font-heading uppercase font-semibold tracking-wider px-8 py-4 hover:bg-white hover:text-black transition-colors">
+        Escribinos por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="stripes h-2 w-full"></div>
+
+<!-- ===== STATS BAR ===== -->
+<section class="bg-white text-black">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 divide-x divide-black/15">
+    <div class="reveal text-center py-8 px-2">
+      <p class="font-heading text-4xl lg:text-5xl font-bold">2</p>
+      <p class="uppercase text-xs sm:text-sm tracking-widest mt-1 text-black/70">Sedes</p>
+    </div>
+    <div class="reveal text-center py-8 px-2">
+      <p class="font-heading text-4xl lg:text-5xl font-bold">4</p>
+      <p class="uppercase text-xs sm:text-sm tracking-widest mt-1 text-black/70">Disciplinas</p>
+    </div>
+    <div class="reveal text-center py-8 px-2 border-t lg:border-t-0 border-black/15">
+      <p class="font-heading text-4xl lg:text-5xl font-bold">7-23</p>
+      <p class="uppercase text-xs sm:text-sm tracking-widest mt-1 text-black/70">Horario</p>
+    </div>
+    <div class="reveal text-center py-8 px-2 border-t lg:border-t-0 border-black/15">
+      <p class="font-heading text-4xl lg:text-5xl font-bold">100%</p>
+      <p class="uppercase text-xs sm:text-sm tracking-widest mt-1 text-black/70">Con AC</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CLASES / SERVICIOS ===== -->
+<section id="clases" class="bg-neutral-950 py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal mb-12 lg:mb-16 max-w-2xl">
+      <p class="font-heading uppercase tracking-[0.3em] text-xs sm:text-sm text-white/50 mb-3">Lo que entrenamos</p>
+      <h2 class="font-heading uppercase font-semibold text-4xl sm:text-5xl">Clases y disciplinas</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10">
+      <!-- Musculación -->
+      <article class="reveal bg-neutral-950 group">
+        <div class="relative h-56 overflow-hidden">
+          <img src="img/sede-tucuman-1.webp" alt="Rack de pesas libres con bancos planos e inclinados, barras y discos sobre piso de goma negro" width="720" height="960" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading uppercase font-semibold text-xl mb-2">Musculación</h3>
+          <p class="text-neutral-300 text-sm leading-relaxed">Pesas libres, bancos, racks y discos para hipertrofia y fuerza a tu ritmo.</p>
+        </div>
+      </article>
+
+      <!-- Funcional -->
+      <article class="reveal bg-neutral-950 group">
+        <div class="relative h-56 overflow-hidden">
+          <img src="img/sede-tucuman-4.webp" alt="Zona de entrenamiento funcional con escalera de agilidad, discos y aros de ejercicio sobre césped sintético" width="1280" height="1706" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading uppercase font-semibold text-xl mb-2">Funcional</h3>
+          <p class="text-neutral-300 text-sm leading-relaxed">Circuitos de alta intensidad con kettlebells, sogas, escaleras y peso corporal.</p>
+        </div>
+      </article>
+
+      <!-- Spinning -->
+      <article class="reveal bg-neutral-950 group">
+        <div class="relative h-56 overflow-hidden">
+          <img src="img/sede-tucuman-2.webp" alt="Bicicletas de spinning en la zona funcional de Black Gym" width="1440" height="1920" loading="lazy" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading uppercase font-semibold text-xl mb-2">Spinning</h3>
+          <p class="text-neutral-300 text-sm leading-relaxed">Clases grupales de ciclismo indoor para quemar calorías y mejorar tu resistencia.</p>
+        </div>
+      </article>
+
+      <!-- Boxeo -->
+      <article class="reveal bg-neutral-950 group">
+        <div class="relative h-56 overflow-hidden">
+          <img src="img/sede-tucuman-3.webp" alt="Zona de máquinas de musculación con espejo de pared en Black Gym" width="720" height="960" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-heading uppercase font-semibold text-xl mb-2">Boxeo</h3>
+          <p class="text-neutral-300 text-sm leading-relaxed">Técnica, potencia y descarga de energía con bolsa, guantes y trabajo de piernas.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEDES ===== -->
+<section id="sedes" class="bg-black py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal mb-12 lg:mb-16 max-w-2xl">
+      <p class="font-heading uppercase tracking-[0.3em] text-xs sm:text-sm text-white/50 mb-3">Dónde estamos</p>
+      <h2 class="font-heading uppercase font-semibold text-4xl sm:text-5xl">Nuestras sedes</h2>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-8">
+      <!-- Tucumán -->
+      <article class="reveal border border-white/15">
+        <div class="relative h-64 overflow-hidden">
+          <img src="img/sede-tucuman-3.webp" alt="Zona de prensa de piernas y máquinas de musculación con espejo de pared en la sede de Black Gym" width="720" height="960" loading="lazy" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+          <span class="absolute bottom-4 left-4 font-heading uppercase tracking-widest text-xs bg-white text-black px-3 py-1">Sede Tucumán</span>
+        </div>
+        <div class="p-6 sm:p-8">
+          <h3 class="font-heading uppercase font-semibold text-2xl mb-4">San Miguel de Tucumán</h3>
+          <ul class="space-y-3 text-sm text-neutral-300">
+            <li class="flex gap-3">
+              <svg class="h-5 w-5 shrink-0 text-white" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+              <span>Av. Independencia &amp; Baltazar Aguirres</span>
+            </li>
+            <li class="flex gap-3">
+              <svg class="h-5 w-5 shrink-0 text-white" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2" /><circle cx="12" cy="12" r="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Lun a Vie 7:00 a 22:00 · Sáb 10:00 a 18:00</span>
+            </li>
+          </ul>
+          <div class="flex flex-wrap gap-3 mt-6">
+            <a href="https://www.instagram.com/blackgym.tuc/" target="_blank" rel="noopener" class="border border-white/30 px-5 py-2.5 text-sm font-heading uppercase tracking-wider hover:bg-white hover:text-black transition-colors">Instagram</a>
+            <a href="https://wa.me/549XXXXXXXXXX" target="_blank" rel="noopener" class="bg-white text-black px-5 py-2.5 text-sm font-heading uppercase tracking-wider font-semibold hover:bg-white/80 transition-colors">WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Catamarca -->
+      <article class="reveal border border-white/15">
+        <div class="relative h-64 overflow-hidden bg-[radial-gradient(circle_at_30%_20%,#2a2a2a,#0a0a0a_70%)] flex items-center justify-center">
+          <!-- Falta foto real de la sede Catamarca -->
+          <svg class="h-16 w-16 text-white/30" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+          </svg>
+          <span class="absolute bottom-4 left-4 font-heading uppercase tracking-widest text-xs bg-white text-black px-3 py-1">Sede Catamarca</span>
+        </div>
+        <div class="p-6 sm:p-8">
+          <h3 class="font-heading uppercase font-semibold text-2xl mb-4">San Fernando del Valle de Catamarca</h3>
+          <ul class="space-y-3 text-sm text-neutral-300">
+            <li class="flex gap-3">
+              <svg class="h-5 w-5 shrink-0 text-white" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+              <span>Av. Misiones y Juan B. Justo</span>
+            </li>
+            <li class="flex gap-3">
+              <svg class="h-5 w-5 shrink-0 text-white" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2" /><circle cx="12" cy="12" r="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Lun a Vie 7:00 a 23:00 · Sáb 9:00 a 17:00</span>
+            </li>
+          </ul>
+          <div class="flex flex-wrap gap-3 mt-6">
+            <a href="https://www.instagram.com/blackgym.cta/" target="_blank" rel="noopener" class="border border-white/30 px-5 py-2.5 text-sm font-heading uppercase tracking-wider hover:bg-white hover:text-black transition-colors">Instagram</a>
+            <a href="https://wa.me/549XXXXXXXXXX" target="_blank" rel="noopener" class="bg-white text-black px-5 py-2.5 text-sm font-heading uppercase tracking-wider font-semibold hover:bg-white/80 transition-colors">WhatsApp</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PLANES ===== -->
+<section id="planes" class="bg-white text-black py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal mb-12 lg:mb-16 max-w-2xl">
+      <p class="font-heading uppercase tracking-[0.3em] text-xs sm:text-sm text-black/70 mb-3">Invertí en vos</p>
+      <h2 class="font-heading uppercase font-semibold text-4xl sm:text-5xl">Planes y precios</h2>
+      <p class="text-black/60 text-sm mt-3">* Precios de ejemplo, a confirmar con el gimnasio.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Mensual -->
+      <div class="reveal border-2 border-black p-8 flex flex-col">
+        <h3 class="font-heading uppercase font-semibold text-2xl mb-1">Mensual</h3>
+        <p class="text-black/60 text-sm mb-6">Ideal para empezar</p>
+        <p class="font-heading text-5xl font-bold mb-1">$25.000</p>
+        <p class="text-black/60 text-sm mb-8">/mes</p>
+        <ul class="space-y-3 text-sm mb-8 flex-1">
+          <li class="flex gap-2"><span>✓</span> Acceso a musculación y funcional</li>
+          <li class="flex gap-2"><span>✓</span> Clases grupales incluidas</li>
+          <li class="flex gap-2"><span>✓</span> Sin permanencia</li>
+        </ul>
+        <a href="#contacto" class="border-2 border-black text-center font-heading uppercase font-semibold tracking-wider px-6 py-3 hover:bg-black hover:text-white transition-colors">Quiero este plan</a>
+      </div>
+
+      <!-- Trimestral (destacado) -->
+      <div class="reveal bg-black text-white p-8 flex flex-col relative md:-mt-4 md:mb-4">
+        <span class="absolute -top-3 left-8 bg-white text-black text-xs font-heading uppercase tracking-widest px-3 py-1">Más elegido</span>
+        <h3 class="font-heading uppercase font-semibold text-2xl mb-1">Trimestral</h3>
+        <p class="text-white/60 text-sm mb-6">3 meses, mejor precio</p>
+        <p class="font-heading text-5xl font-bold mb-1">$69.000</p>
+        <p class="text-white/60 text-sm mb-8">$23.000/mes</p>
+        <ul class="space-y-3 text-sm mb-8 flex-1">
+          <li class="flex gap-2"><span>✓</span> Acceso a musculación y funcional</li>
+          <li class="flex gap-2"><span>✓</span> Clases grupales incluidas</li>
+          <li class="flex gap-2"><span>✓</span> Evaluación física inicial</li>
+        </ul>
+        <a href="#contacto" class="bg-white text-black text-center font-heading uppercase font-semibold tracking-wider px-6 py-3 hover:bg-white/80 transition-colors">Quiero este plan</a>
+      </div>
+
+      <!-- Anual -->
+      <div class="reveal border-2 border-black p-8 flex flex-col">
+        <h3 class="font-heading uppercase font-semibold text-2xl mb-1">Anual</h3>
+        <p class="text-black/60 text-sm mb-6">Compromiso a full</p>
+        <p class="font-heading text-5xl font-bold mb-1">$240.000</p>
+        <p class="text-black/60 text-sm mb-8">$20.000/mes</p>
+        <ul class="space-y-3 text-sm mb-8 flex-1">
+          <li class="flex gap-2"><span>✓</span> Acceso a musculación y funcional</li>
+          <li class="flex gap-2"><span>✓</span> Clases grupales incluidas</li>
+          <li class="flex gap-2"><span>✓</span> Evaluación física + seguimiento</li>
+        </ul>
+        <a href="#contacto" class="border-2 border-black text-center font-heading uppercase font-semibold tracking-wider px-6 py-3 hover:bg-black hover:text-white transition-colors">Quiero este plan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALERÍA ===== -->
+<section id="galeria" class="bg-neutral-950 py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal mb-12 lg:mb-16 max-w-2xl">
+      <p class="font-heading uppercase tracking-[0.3em] text-xs sm:text-sm text-white/50 mb-3">Así se entrena</p>
+      <h2 class="font-heading uppercase font-semibold text-4xl sm:text-5xl">Galería</h2>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      <div class="reveal overflow-hidden aspect-[3/4] group">
+        <img src="img/sede-tucuman-1.webp" alt="Rack de pesas libres con bancos planos e inclinados, barras y discos sobre piso de goma negro" width="720" height="960" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+      <div class="reveal overflow-hidden aspect-[3/4] lg:row-span-2 lg:aspect-auto lg:h-full group">
+        <img src="img/sede-tucuman-2.webp" alt="Zona funcional con bicicletas de spinning, kettlebells de colores y saco de boxeo sobre piso de césped sintético" width="1440" height="1920" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+      <div class="reveal overflow-hidden aspect-[3/4] group">
+        <img src="img/sede-tucuman-3.webp" alt="Zona de prensa de piernas y máquinas de musculación con espejo de pared" width="720" height="960" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+      <div class="reveal overflow-hidden aspect-[3/4] group">
+        <img src="img/sede-tucuman-4.webp" alt="Zona de entrenamiento funcional con escalera de agilidad, discos y aros de ejercicio sobre césped sintético" width="1280" height="1706" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+      <div class="reveal overflow-hidden aspect-[3/4] group">
+        <img src="img/sede-tucuman-3.webp" alt="Máquinas de musculación reflejadas en el espejo de pared del gimnasio" width="720" height="960" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+      <div class="reveal overflow-hidden aspect-[3/4] group">
+        <img src="img/sede-tucuman-1.webp" alt="Bancos y discos de la zona de pesas libres de Black Gym" width="720" height="960" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOBRE NOSOTROS ===== -->
+<section id="nosotros" class="bg-black py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <p class="font-heading uppercase tracking-[0.3em] text-xs sm:text-sm text-white/50 mb-3">Quiénes somos</p>
+      <h2 class="font-heading uppercase font-semibold text-4xl sm:text-5xl mb-6">Entrená con nosotros</h2>
+      <p class="text-neutral-300 leading-relaxed mb-4">
+        Black Gym nació con una idea simple: ofrecer un espacio de entrenamiento serio, con equipamiento nuevo y buena atención, sin vueltas. Hoy tenemos dos sedes, en Tucumán y Catamarca, pensadas para que entrenes cómodo todo el año.
+      </p>
+      <p class="text-neutral-300 leading-relaxed mb-8">
+        Nuestro equipo de profesores acompaña cada proceso, desde el primer día en el gimnasio hasta que alcances tus objetivos, ya sea sumar fuerza, bajar de peso o simplemente sostener un hábito saludable.
+      </p>
+      <div class="grid grid-cols-3 gap-4">
+        <div class="border-t border-white/20 pt-4">
+          <p class="font-heading text-3xl font-bold">4</p>
+          <p class="text-xs uppercase tracking-wider text-neutral-400 mt-1">Disciplinas</p>
+        </div>
+        <div class="border-t border-white/20 pt-4">
+          <p class="font-heading text-3xl font-bold">2</p>
+          <p class="text-xs uppercase tracking-wider text-neutral-400 mt-1">Provincias</p>
+        </div>
+        <div class="border-t border-white/20 pt-4">
+          <p class="font-heading text-3xl font-bold">6</p>
+          <p class="text-xs uppercase tracking-wider text-neutral-400 mt-1">Días por semana</p>
+        </div>
+      </div>
+    </div>
+    <div class="reveal relative">
+      <div class="aspect-[4/5] overflow-hidden border border-white/15">
+        <img src="img/sede-tucuman-4.webp" alt="Espacio de entrenamiento funcional de Black Gym con piso de césped sintético" width="1280" height="1706" loading="lazy" class="w-full h-full object-cover">
+      </div>
+      <div class="stripes absolute -bottom-3 -right-3 h-16 w-16 hidden sm:block"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section id="contacto" class="bg-neutral-950 py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12">
+    <div class="reveal">
+      <p class="font-heading uppercase tracking-[0.3em] text-xs sm:text-sm text-white/50 mb-3">Escribinos</p>
+      <h2 class="font-heading uppercase font-semibold text-4xl sm:text-5xl mb-6">Contacto</h2>
+      <p class="text-neutral-300 leading-relaxed mb-8">
+        Contanos qué sede te queda más cerca y qué disciplina te interesa. Te respondemos a la brevedad para coordinar una clase de prueba.
+      </p>
+
+      <div class="space-y-6 text-sm">
+        <div class="border border-white/15 p-5">
+          <p class="font-heading uppercase tracking-wider font-semibold mb-2">Sede Tucumán</p>
+          <p class="text-neutral-300">Av. Independencia &amp; Baltazar Aguirres, San Miguel de Tucumán</p>
+          <p class="text-neutral-300">Lun a Vie 7:00 a 22:00 · Sáb 10:00 a 18:00</p>
+          <a href="https://www.instagram.com/blackgym.tuc/" target="_blank" rel="noopener" class="inline-block mt-2 underline hover:text-white/70">@blackgym.tuc</a>
+        </div>
+        <div class="border border-white/15 p-5">
+          <p class="font-heading uppercase tracking-wider font-semibold mb-2">Sede Catamarca</p>
+          <p class="text-neutral-300">Av. Misiones y Juan B. Justo, San Fernando del Valle de Catamarca</p>
+          <p class="text-neutral-300">Lun a Vie 7:00 a 23:00 · Sáb 9:00 a 17:00</p>
+          <a href="https://www.instagram.com/blackgym.cta/" target="_blank" rel="noopener" class="inline-block mt-2 underline hover:text-white/70">@blackgym.cta</a>
+        </div>
+      </div>
+    </div>
+
+    <form class="reveal bg-black border border-white/15 p-6 sm:p-8 space-y-5" action="#" method="POST">
+      <div>
+        <label for="nombre" class="block font-heading uppercase text-xs tracking-wider mb-2">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required autocomplete="name" class="w-full bg-neutral-950 border border-white/40 px-4 py-3 text-sm focus:outline-none focus:border-white placeholder:text-neutral-400" placeholder="Tu nombre completo">
+      </div>
+      <div>
+        <label for="contacto-medio" class="block font-heading uppercase text-xs tracking-wider mb-2">Email o teléfono</label>
+        <input type="text" id="contacto-medio" name="contacto" required autocomplete="email" class="w-full bg-neutral-950 border border-white/40 px-4 py-3 text-sm focus:outline-none focus:border-white placeholder:text-neutral-400" placeholder="tu@email.com o tu WhatsApp">
+      </div>
+      <div>
+        <label for="sede" class="block font-heading uppercase text-xs tracking-wider mb-2">Sede de interés</label>
+        <select id="sede" name="sede" class="w-full bg-neutral-950 border border-white/40 px-4 py-3 text-sm focus:outline-none focus:border-white">
+          <option value="tucuman">Tucumán</option>
+          <option value="catamarca">Catamarca</option>
+          <option value="cualquiera">Cualquiera</option>
+        </select>
+      </div>
+      <div>
+        <label for="mensaje" class="block font-heading uppercase text-xs tracking-wider mb-2">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required class="w-full bg-neutral-950 border border-white/40 px-4 py-3 text-sm focus:outline-none focus:border-white placeholder:text-neutral-400" placeholder="Contanos qué disciplina te interesa"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-white text-black font-heading uppercase font-semibold tracking-wider px-6 py-4 hover:bg-white/80 transition-colors">
+        Enviar mensaje
+      </button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-black border-t border-white/10 py-14">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <img src="img/logo.webp" alt="Black Gym" width="1080" height="1080" loading="lazy" class="h-10 w-10 object-cover rounded-sm border border-white/20">
+          <span class="font-heading uppercase font-semibold tracking-wide">Black Gym</span>
+        </div>
+        <p class="text-neutral-400 text-sm">Máquinas nuevas · Aire acondicionado. Musculación, funcional, spinning y boxeo en Tucumán y Catamarca.</p>
+      </div>
+
+      <div>
+        <p class="font-heading uppercase text-sm tracking-wider mb-4">Sede Tucumán</p>
+        <p class="text-neutral-400 text-sm mb-1">Av. Independencia &amp; Baltazar Aguirres</p>
+        <p class="text-neutral-400 text-sm mb-1">San Miguel de Tucumán</p>
+        <p class="text-neutral-400 text-sm mb-3">Lun a Vie 7 a 22 hs · Sáb 10 a 18 hs</p>
+        <a href="https://www.instagram.com/blackgym.tuc/" target="_blank" rel="noopener" class="text-sm underline hover:text-white/70">@blackgym.tuc</a>
+      </div>
+
+      <div>
+        <p class="font-heading uppercase text-sm tracking-wider mb-4">Sede Catamarca</p>
+        <p class="text-neutral-400 text-sm mb-1">Av. Misiones y Juan B. Justo</p>
+        <p class="text-neutral-400 text-sm mb-1">San Fernando del Valle de Catamarca</p>
+        <p class="text-neutral-400 text-sm mb-3">Lun a Vie 7 a 23 hs · Sáb 9 a 17 hs</p>
+        <a href="https://www.instagram.com/blackgym.cta/" target="_blank" rel="noopener" class="text-sm underline hover:text-white/70">@blackgym.cta</a>
+      </div>
+
+      <div>
+        <p class="font-heading uppercase text-sm tracking-wider mb-4">Contacto</p>
+        <p class="text-neutral-400 text-sm mb-1">info@blackgym.com.ar <span class="text-neutral-400">(ejemplo)</span></p>
+        <a href="https://wa.me/549XXXXXXXXXX" target="_blank" rel="noopener" class="text-sm underline hover:text-white/70">WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="stripes h-1.5 w-full my-10"></div>
+
+    <p class="text-neutral-400 text-xs text-center">© 2026 Black Gym. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- ===== BOTÓN FLOTANTE WHATSAPP ===== -->
+<a href="https://wa.me/549XXXXXXXXXX" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp" class="fixed bottom-5 right-5 z-50 bg-white text-black h-14 w-14 flex items-center justify-center rounded-full shadow-lg hover:scale-110 transition-transform">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="h-7 w-7" fill="currentColor" aria-hidden="true">
+    <path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.386.702 4.607 1.912 6.47L4 29l7.72-1.876A11.94 11.94 0 0016 27c6.627 0 12-5.373 12-12S22.628 3 16.001 3zm0 21.75c-1.995 0-3.85-.586-5.41-1.596l-.388-.246-4.585 1.114 1.15-4.47-.253-.4A9.71 9.71 0 016.25 15c0-5.376 4.375-9.75 9.751-9.75S25.75 9.624 25.75 15s-4.373 9.75-9.749 9.75zm5.35-7.29c-.293-.147-1.735-.856-2.004-.953-.269-.098-.464-.147-.66.147-.196.293-.757.953-.928 1.15-.171.196-.342.22-.635.073-.293-.147-1.238-.456-2.358-1.454-.872-.778-1.461-1.74-1.632-2.033-.171-.293-.018-.452.129-.598.132-.132.293-.342.44-.513.147-.171.196-.293.293-.489.098-.196.049-.367-.024-.514-.073-.147-.66-1.59-.904-2.178-.238-.572-.48-.494-.66-.503l-.562-.01c-.196 0-.514.073-.783.367-.269.293-1.026 1.002-1.026 2.444 0 1.442 1.05 2.836 1.197 3.032.147.196 2.067 3.157 5.008 4.428.7.302 1.246.483 1.672.618.702.223 1.342.192 1.848.117.564-.084 1.735-.71 1.98-1.395.245-.685.245-1.272.171-1.395-.073-.122-.269-.196-.562-.343z"/>
+  </svg>
+</a>
+
+<script>
+  // Menú móvil
+  (function () {
+    const btn = document.getElementById('menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-open');
+    const iconClose = document.getElementById('icon-close');
+
+    btn.addEventListener('click', function () {
+      const isHidden = menu.classList.contains('hidden');
+      menu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+    });
+
+    menu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        menu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  })();
+
+  // Reveal al hacer scroll
+  (function () {
+    const items = document.querySelectorAll('.reveal');
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('is-visible'); });
+      return;
+    }
+
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+    items.forEach(function (el) { observer.observe(el); });
+  })();
+</script>
+
+</body>
+</html>
